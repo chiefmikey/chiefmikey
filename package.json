@@ -4,7 +4,7 @@
   "type": "module",
   "description": "github.com/chiefmikey",
   "devDependencies": {
-    "mikey-pro": "^10.3.3"
+    "mikey-pro": "^10.3.13"
   },
   "homepage": "https://github.com/chiefmikey/chiefmikey#readme",
   "repository": {
@@ -15,8 +15,5 @@
     "url": "https://github.com/chiefmikey/chiefmikey/issues"
   },
   "license": "MIT",
-  "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)",
-  "overrides": {
-    "handlebars": "^4.7.10"
-  }
+  "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)"
 }
