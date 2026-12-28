@@ -3,9 +3,6 @@
   "version": "1.0.0",
   "type": "module",
   "description": "github.com/chiefmikey",
-  "devDependencies": {
-    "mikey-pro": "^10.3.20"
-  },
   "homepage": "https://github.com/chiefmikey/chiefmikey#readme",
   "repository": {
     "type": "git",
@@ -15,5 +12,8 @@
     "url": "https://github.com/chiefmikey/chiefmikey/issues"
   },
   "license": "MIT",
-  "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)"
+  "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)",
+  "devDependencies": {
+    "mikey-pro": "^10.3.26"
+  }
 }
