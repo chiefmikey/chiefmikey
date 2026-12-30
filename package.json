@@ -14,6 +14,6 @@
   "license": "MIT",
   "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)",
   "devDependencies": {
-    "mikey-pro": "^10.3.26"
+    "mikey-pro": "^10.4.0"
   }
 }
